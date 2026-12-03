@@ -7,7 +7,7 @@
   <circle cx="40" cy="18" r="5" fill="#525252"/>
   <circle cx="58" cy="18" r="5" fill="#737373"/>
   <text x="80" y="22" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#e5e5e5">$ contrib --year 2026 --auto</text>
-  <text x="838" y="22" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#a3a3a3">14 contributions in 2026</text>
+  <text x="838" y="22" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#a3a3a3">16 contributions in 2026</text>
   <text x="64" y="72" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#737373">Jan</text>
   <text x="134" y="72" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#737373">Feb</text>
   <text x="190" y="72" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#737373">Mar</text>
@@ -359,8 +359,8 @@
   <rect x="736" y="98" width="11" height="11" rx="2" fill="#161616" stroke="#242424" stroke-width="0.6"><title>2026-11-30: 0 contributions</title></rect>
   <rect x="736" y="112" width="11" height="11" rx="2" fill="#161616" stroke="#242424" stroke-width="0.6"><title>2026-12-01: 0 contributions</title></rect>
   <rect x="736" y="126" width="11" height="11" rx="2" fill="#161616" stroke="#242424" stroke-width="0.6"><title>2026-12-02: 0 contributions</title></rect>
-  <rect x="736" y="140" width="11" height="11" rx="2" fill="#161616" stroke="#242424" stroke-width="0.6"><title>2026-12-03: 0 contributions</title></rect>
-  <rect x="736" y="154" width="11" height="11" rx="2" fill="#161616" stroke="#242424" stroke-width="0.6"><title>2026-12-04: 0 contributions</title></rect>
+  <rect x="736" y="140" width="11" height="11" rx="2" fill="#ffffff"><title>2026-12-03: 1 contributions</title></rect>
+  <rect x="736" y="154" width="11" height="11" rx="2" fill="#ffffff"><title>2026-12-04: 1 contributions</title></rect>
   <rect x="736" y="168" width="11" height="11" rx="2" fill="#161616" stroke="#242424" stroke-width="0.6"><title>2026-12-05: 0 contributions</title></rect>
   <rect x="750" y="84" width="11" height="11" rx="2" fill="#161616" stroke="#242424" stroke-width="0.6"><title>2026-12-06: 0 contributions</title></rect>
   <rect x="750" y="98" width="11" height="11" rx="2" fill="#161616" stroke="#242424" stroke-width="0.6"><title>2026-12-07: 0 contributions</title></rect>
